@@ -1,0 +1,19 @@
+# Mengabaikan dataset yang diunduh (Kagglehub cache)
+.cache/
+
+# Mengabaikan file gambar dataset (format yang ada di notebook Anda)
+*.tif
+*.jpg
+*.png
+
+# Mengabaikan file model hasil training
+*.h5
+
+# Mengabaikan folder virtual environment (jika pakai venv/conda)
+venv/
+env/
+.env
+
+# Mengabaikan folder internal Python & Jupyter
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,13 @@
+kagglehub
+os-sys
+pathlib
+matplotlib
+Pillow
+numpy
+pandas
+cv2
+shutil
+tqdm
+sklearn
+tensorflow
+tensorflow.keras
